@@ -1,0 +1,14 @@
+# Heavy binaries and build artifacts
+*.iso
+*.img
+*.bin
+*.so
+*.o
+*.a
+*.pyc
+__pycache__/
+*.log
+
+# Build directories
+work/
+out/
